@@ -204,6 +204,11 @@
     "deleted": 21760,
     "oid": "703851c74d112ed60aeb7d466f26212b3fc065ae"
   },
+  "wagura-maurice/biotech-roadmap": {
+    "added": 1311,
+    "deleted": 0,
+    "oid": "2eb12d2435f49b2155a8c8576691dea008af1b3c"
+  },
   "wagura-maurice/boilerplate": {
     "added": 521218,
     "deleted": 193030,
@@ -253,6 +258,11 @@
     "added": 8689,
     "deleted": 4,
     "oid": "3b8a56673733f9801bf1f575c407d1d3b13e20ec"
+  },
+  "wagura-maurice/ccru_numogram": {
+    "added": 98,
+    "deleted": 0,
+    "oid": "cbdd860df5c0c6cf91161d501936d7c65d43a0fe"
   },
   "wagura-maurice/cert_vatzac": {
     "added": 24158,
@@ -675,9 +685,9 @@
     "oid": "c50f9d6594828b6d29977b49e67391007e5b02fa"
   },
   "wagura-maurice/ke-msisdn-validator": {
-    "added": 1853,
-    "deleted": 23,
-    "oid": "dbf0250613ba1a0a5899a424606db7a6bda85adf"
+    "added": 2130,
+    "deleted": 34,
+    "oid": "0be4b59ca84d0b34bddad02249d270214054efd2"
   },
   "wagura-maurice/kubernetes": {
     "added": 3876471,
@@ -758,6 +768,11 @@
     "added": 244,
     "deleted": 27,
     "oid": "51f09537aa31a1f59e36abad9efa57d4a3645f40"
+  },
+  "wagura-maurice/meth_3js": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "6f56c0fd47bac923e56c32e416d80f940e3928b0"
   },
   "wagura-maurice/microfinance": {
     "added": 2024,
@@ -1150,9 +1165,9 @@
     "oid": "5137925fd25e181f82ae3e9bc7a15087ed56f956"
   },
   "wagura-maurice/wagura-maurice": {
-    "added": 1483,
-    "deleted": 690,
-    "oid": "fe64fb9c94851b262cf704f23ef345972439812d"
+    "added": 6701,
+    "deleted": 0,
+    "oid": "23110690818985297c55f24d2ee97a2945eca8dd"
   },
   "wagura-maurice/waguramaurice.com": {
     "added": 118909,
@@ -1173,6 +1188,11 @@
     "added": 500054,
     "deleted": 66829,
     "oid": "715b3dd23acb2fc3ac2403084bb52654a2176de9"
+  },
+  "wagura-maurice/wild-trail-adventures": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "5289aabdf7c99c0b99f79d7b5e2f783d71f921d6"
   },
   "wagura-maurice/xdk": {
     "added": 85215,
