@@ -12,7 +12,7 @@
   <rect x="0.5" y="0.5" width="813" height="339" rx="8" stroke="rgba(255,255,255,0.15)" fill="rgba(0,0,0,0)"/>
   <rect x="0.5" y="0.5" width="813" height="47" rx="8" stroke="rgba(255,255,255,0.1)"/>
   <text x="20" y="30" class="sans title">6 Contributions in the Last 30 Days</text>
-    <rect x="420" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="1.0"/>
+    <rect x="420" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="431" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="442" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="453" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
@@ -32,8 +32,8 @@
     <rect x="607" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="618" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="629" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
-    <rect x="640" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
-    <rect x="651" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.5"/>
+    <rect x="640" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.5"/>
+    <rect x="651" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="662" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="673" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
     <rect x="684" y="19" width="8" height="8" rx="1.5" fill="#EC4899" opacity="0.2"/>
@@ -73,5 +73,5 @@
   <rect x="220" y="266" width="80" height="10" rx="5" fill="#CF54FC"/>
   <text x="630" y="276" class="mono" fill="#777">1 events</text>
 
-  <text x="407" y="330" class="sans cap" text-anchor="middle">Generated 2026-12-26 04:33 UTC from live GitHub events</text>
+  <text x="407" y="330" class="sans cap" text-anchor="middle">Generated 2026-12-27 04:14 UTC from live GitHub events</text>
 </svg>
